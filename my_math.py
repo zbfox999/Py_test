@@ -12,7 +12,7 @@ def div(a: int, b: int):
 
 
 def mul(a: int, b: int):
-    """xxx"""
+    """xxxx"""
     return a * b
 
 
