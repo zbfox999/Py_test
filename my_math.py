@@ -17,5 +17,5 @@ def mul(a: int, b: int):
 
 
 def sub(a: int, b: int):
-    """yyy"""
+    """yyyy"""
     return round(a - b)
