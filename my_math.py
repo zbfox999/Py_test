@@ -8,3 +8,7 @@ def div(a: int, b: int):
         raise ZeroDivisionError()
     else:
         return a / b
+
+def mul(a: int, b: int):
+    """xxx"""
+    return a * b
