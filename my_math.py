@@ -8,3 +8,7 @@ def div(a: int, b: int):
         raise ZeroDivisionError()
     else:
         return a / b
+
+def sub(a: int, b: int):
+    """yyy"""
+    return round(a - b)
