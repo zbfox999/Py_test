@@ -2,6 +2,7 @@
 Doc
 """
 
+
 def div(a: int, b: int):
     """xxx"""
     if b == 0:
@@ -9,6 +10,12 @@ def div(a: int, b: int):
     else:
         return a / b
 
+
 def mul(a: int, b: int):
     """xxx"""
     return a * b
+
+
+def sub(a: int, b: int):
+    """yyy"""
+    return round(a - b)
