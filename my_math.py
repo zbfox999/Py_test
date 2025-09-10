@@ -4,7 +4,7 @@ Doc
 
 
 def div(a: int, b: int):
-    """xxx"""
+    """xxxz"""
     if b == 0:
         raise ZeroDivisionError()
     else:
